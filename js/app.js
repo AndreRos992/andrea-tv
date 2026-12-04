@@ -18,8 +18,7 @@ async function loadWatching() {
     });
 }
 
-loadWatching();
-loadWatchlist();
+
 
 async function loadWatchlist() {
 
@@ -42,3 +41,6 @@ async function loadWatchlist() {
     });
 
 }
+
+loadWatching();
+loadWatchlist();
