@@ -42,5 +42,42 @@ async function loadWatchlist() {
 
 }
 
+
+
+async function loadWatched() {
+
+    const response = await fetch('./data/watched.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('watched-container');
+
+    container.innerHTML = '';
+
+    // Preferite
+    data.favorites.forEach(show => {
+
+        const li = document.createElement('li');
+
+        li.textContent = `⭐ ${show.title} (${show.rating}/10)`;
+
+        container.appendChild(li);
+
+    });
+
+    // Piaciute
+    data.liked.forEach(show => {
+
+        const li = document.createElement('li');
+
+        li.textContent = `👍 ${show.title} (${show.rating}/10)`;
+
+        container.appendChild(li);
+
+    });
+
+}
+
 loadWatching();
 loadWatchlist();
+loadWatched();
