@@ -1,0 +1,45 @@
+{
+  "favorites": [
+    {"title":"Band of Brothers","rating":10},
+    {"title":"The Pacific","rating":10},
+    {"title":"Breaking Bad","rating":10},
+    {"title":"Game of Thrones","rating":9},
+    {"title":"Better Call Saul","rating":9},
+    {"title":"Peaky Blinders","rating":9},
+    {"title":"Narcos","rating":9},
+    {"title":"True Detective","rating":9}
+  ],
+  "liked": [
+    {"title":"Dark","rating":7},
+    {"title":"The Sopranos","rating":8},
+    {"title":"The Wire","rating":7},
+    {"title":"Fargo","rating":8},
+    {"title":"Friends","rating":8},
+    {"title":"The Office","rating":8},
+    {"title":"Mindhunter","rating":8},
+    {"title":"Black Mirror","rating":7},
+    {"title":"Mr. Robot","rating":7},
+    {"title":"Boardwalk Empire","rating":7},
+    {"title":"Vikings","rating":7},
+    {"title":"Yellowstone","rating":7}
+  ],
+  "seen": [
+    "Power",
+    "How I Met Your Mother",
+    "House of Cards",
+    "Gomorra",
+    "The Big Bang Theory",
+    "Suits",
+    "Mad Men",
+    "Lupin",
+    "Stranger Things",
+    "Squid Game",
+    "Dahmer",
+    "La Casa di Carta",
+    "La Regina degli Scacchi",
+    "Ozark",
+    "Adolescence",
+    "Hunters",
+    "The Gentlemen"
+  ]
+}
