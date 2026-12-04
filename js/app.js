@@ -19,3 +19,26 @@ async function loadWatching() {
 }
 
 loadWatching();
+loadWatchlist();
+
+async function loadWatchlist() {
+
+    const response = await fetch('./data/watchlist.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('watchlist-container');
+
+    container.innerHTML = '';
+
+    data.watchlist.forEach(title => {
+
+        const li = document.createElement('li');
+
+        li.textContent = title;
+
+        container.appendChild(li);
+
+    });
+
+}
