@@ -1,1 +1,26 @@
-
+{
+  "name": "Andrea",
+  "platforms": [
+    "Netflix",
+    "Prime Video",
+    "Sky",
+    "Paramount+"
+  ],
+  "tvShows": [
+    "MasterChef",
+    "X Factor"
+  ],
+  "sports": [
+    "Formula 1",
+    "Milan"
+  ],
+  "favoriteGenres": [
+    "Crime",
+    "Drama",
+    "War",
+    "Historical",
+    "Thriller",
+    "Political",
+    "Western"
+  ]
+}
