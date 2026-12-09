@@ -88,7 +88,55 @@ async function loadLive() {
 
 }
 
+async function loadSeries() {
+
+    const response = await fetch('./data/series.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('series-container');
+
+    container.innerHTML = '';
+
+    data.series.forEach(item => {
+
+        const li = document.createElement('li');
+
+        li.textContent =
+            `${item.title} • ${item.platform} • Score ${item.score}`;
+
+        container.appendChild(li);
+
+    });
+
+}
+
+async function loadMovies() {
+
+    const response = await fetch('./data/movies.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('movies-container');
+
+    container.innerHTML = '';
+
+    data.movies.forEach(item => {
+
+        const li = document.createElement('li');
+
+        li.textContent =
+            `${item.title} • ${item.platform} • Score ${item.score}`;
+
+        container.appendChild(li);
+
+    });
+
+}
+
 loadWatching();
 loadWatchlist();
 loadRecommendations();
 loadLive();
+loadSeries();
+loadMovies();
