@@ -65,7 +65,30 @@ async function loadRecommendations() {
 
 }
 
+async function loadLive() {
+
+    const response = await fetch('./data/live.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('live-container');
+
+    container.innerHTML = '';
+
+    data.live.forEach(item => {
+
+        const li = document.createElement('li');
+
+        li.textContent =
+            `${item.time} • ${item.title} • ${item.channel}`;
+
+        container.appendChild(li);
+
+    });
+
+}
 
 loadWatching();
 loadWatchlist();
 loadRecommendations();
+loadLive();
