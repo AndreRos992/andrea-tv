@@ -83,8 +83,25 @@ ul {
     font-size: 12px;
     font-weight: bold;
     margin-top: 8px;
-
 }   
+.items-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+
+}
+@media (max-width: 768px) {
+
+    .items-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}    
 </style>
     
 </head>
@@ -105,9 +122,9 @@ ul {
 
     <h2>📡 Live Stasera</h2>
 
-    <ul id="live-container">
+  <div id="live-container" class="items-grid">
 
-    </ul>
+</div>
 
 </div>
     
@@ -126,9 +143,9 @@ ul {
 
     <h2>📺 Serie</h2>
 
-    <ul id="series-container">
+    <div id="series-container" class="items-grid">
 
-    </ul>
+</div>
 
 </div>
 
@@ -136,9 +153,9 @@ ul {
 
     <h2>🎬 Film</h2>
 
-    <ul id="movies-container">
+    <div id="movies-container" class="items-grid">
 
-    </ul>
+</div>
 
 </div>
 
