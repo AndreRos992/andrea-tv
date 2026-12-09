@@ -1,45 +1,192 @@
 {
-  "favorites": [
-    {"title":"Band of Brothers","rating":10},
-    {"title":"The Pacific","rating":10},
-    {"title":"Breaking Bad","rating":10},
-    {"title":"Game of Thrones","rating":9},
-    {"title":"Better Call Saul","rating":9},
-    {"title":"Peaky Blinders","rating":9},
-    {"title":"Narcos","rating":9},
-    {"title":"True Detective","rating":9}
-  ],
-  "liked": [
-    {"title":"Dark","rating":7},
-    {"title":"The Sopranos","rating":8},
-    {"title":"The Wire","rating":7},
-    {"title":"Fargo","rating":8},
-    {"title":"Friends","rating":8},
-    {"title":"The Office","rating":8},
-    {"title":"Mindhunter","rating":8},
-    {"title":"Black Mirror","rating":7},
-    {"title":"Mr. Robot","rating":7},
-    {"title":"Boardwalk Empire","rating":7},
-    {"title":"Vikings","rating":7},
-    {"title":"Yellowstone","rating":7}
-  ],
-  "seen": [
-    "Power",
-    "How I Met Your Mother",
-    "House of Cards",
-    "Gomorra",
-    "The Big Bang Theory",
-    "Suits",
-    "Mad Men",
-    "Lupin",
-    "Stranger Things",
-    "Squid Game",
-    "Dahmer",
-    "La Casa di Carta",
-    "La Regina degli Scacchi",
-    "Ozark",
-    "Adolescence",
-    "Hunters",
-    "The Gentlemen"
+  "items": [
+    {
+      "title": "Band of Brothers",
+      "type": "series",
+      "rating": 10,
+      "favorite": true
+    },
+    {
+      "title": "The Pacific",
+      "type": "series",
+      "rating": 10,
+      "favorite": true
+    },
+    {
+      "title": "Breaking Bad",
+      "type": "series",
+      "rating": 10,
+      "favorite": true
+    },
+    {
+      "title": "Game of Thrones",
+      "type": "series",
+      "rating": 9,
+      "favorite": true
+    },
+    {
+      "title": "Better Call Saul",
+      "type": "series",
+      "rating": 9,
+      "favorite": true
+    },
+    {
+      "title": "Peaky Blinders",
+      "type": "series",
+      "rating": 9,
+      "favorite": true
+    },
+    {
+      "title": "Narcos",
+      "type": "series",
+      "rating": 9,
+      "favorite": true
+    },
+    {
+      "title": "True Detective",
+      "type": "series",
+      "rating": 9,
+      "favorite": true
+    },
+    {
+      "title": "Dark",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "The Sopranos",
+      "type": "series",
+      "rating": 8,
+      "favorite": false
+    },
+    {
+      "title": "The Wire",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Fargo",
+      "type": "series",
+      "rating": 8,
+      "favorite": false
+    },
+    {
+      "title": "Friends",
+      "type": "series",
+      "rating": 8,
+      "favorite": false
+    },
+    {
+      "title": "The Office",
+      "type": "series",
+      "rating": 8,
+      "favorite": false
+    },
+    {
+      "title": "Mindhunter",
+      "type": "series",
+      "rating": 8,
+      "favorite": false
+    },
+    {
+      "title": "Black Mirror",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Mr. Robot",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Boardwalk Empire",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Vikings",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Yellowstone",
+      "type": "series",
+      "rating": 7,
+      "favorite": false
+    },
+    {
+      "title": "Power",
+      "type": "series"
+    },
+    {
+      "title": "How I Met Your Mother",
+      "type": "series"
+    },
+    {
+      "title": "House of Cards",
+      "type": "series"
+    },
+    {
+      "title": "Gomorra",
+      "type": "series"
+    },
+    {
+      "title": "The Big Bang Theory",
+      "type": "series"
+    },
+    {
+      "title": "Suits",
+      "type": "series"
+    },
+    {
+      "title": "Mad Men",
+      "type": "series"
+    },
+    {
+      "title": "Lupin",
+      "type": "series"
+    },
+    {
+      "title": "Stranger Things",
+      "type": "series"
+    },
+    {
+      "title": "Squid Game",
+      "type": "series"
+    },
+    {
+      "title": "Dahmer",
+      "type": "series"
+    },
+    {
+      "title": "La Casa di Carta",
+      "type": "series"
+    },
+    {
+      "title": "La Regina degli Scacchi",
+      "type": "series"
+    },
+    {
+      "title": "Ozark",
+      "type": "series"
+    },
+    {
+      "title": "Adolescence",
+      "type": "series"
+    },
+    {
+      "title": "Hunters",
+      "type": "series"
+    },
+    {
+      "title": "The Gentlemen",
+      "type": "series"
+    }
   ]
 }
