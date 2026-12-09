@@ -1,0 +1,22 @@
+{
+  "live": [
+    {
+      "title": "MasterChef",
+      "channel": "Sky Uno",
+      "time": "21:15",
+      "type": "TV"
+    },
+    {
+      "title": "Milan - Juventus",
+      "channel": "DAZN",
+      "time": "20:45",
+      "type": "SPORT"
+    },
+    {
+      "title": "Top Gun Maverick",
+      "channel": "Sky Cinema Uno",
+      "time": "21:15",
+      "type": "MOVIE"
+    }
+  ]
+}
