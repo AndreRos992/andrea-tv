@@ -129,17 +129,21 @@ async function loadMovies() {
 
     data.movies.forEach(item => {
 
-        const li = document.createElement('li');
+        const card = document.createElement('div');
 
-        li.textContent =
-            `${item.title} • ${item.platform} • Score ${item.score}`;
+        card.className = 'item-card';
 
-        container.appendChild(li);
+        card.innerHTML = `
+            <div class="item-title">${item.title}</div>
+            <div class="item-info">${item.platform}</div>
+            <div class="score">⭐ Score ${item.score}</div>
+        `;
+
+        container.appendChild(card);
 
     });
 
 }
-
 loadWatching();
 loadWatchlist();
 loadRecommendations();
