@@ -1,3 +1,23 @@
+function getPlatformClass(platform) {
+
+    const p = platform.toLowerCase();
+
+    if (p.includes('netflix')) return 'netflix';
+
+    if (p.includes('prime')) return 'prime';
+
+    if (p.includes('disney')) return 'disney';
+
+    if (p.includes('paramount')) return 'paramount';
+
+    if (p.includes('dazn')) return 'dazn';
+
+    if (p.includes('apple')) return 'apple';
+
+    return 'sky';
+
+}
+
 async function loadWatching() {
 
     const response = await fetch('./data/watching.json');
@@ -127,11 +147,20 @@ async function loadSeries() {
 
         card.className = 'item-card';
 
-        card.innerHTML = `
-            <div class="item-title">${item.title}</div>
-            <div class="item-info">${item.platform}</div>
-            <div class="score">⭐ Score ${item.score}</div>
-        `;
+        const platformClass =
+    getPlatformClass(item.platform);
+
+card.innerHTML = `
+    <div class="item-title">${item.title}</div>
+
+    <div class="platform-badge ${platformClass}">
+        ${item.platform}
+    </div>
+
+    <div class="score">
+        ⭐ ${item.score}
+    </div>
+`;
 
         container.appendChild(card);
 
@@ -156,11 +185,20 @@ async function loadMovies() {
 
         card.className = 'item-card';
 
-        card.innerHTML = `
-            <div class="item-title">${item.title}</div>
-            <div class="item-info">${item.platform}</div>
-            <div class="score">⭐ Score ${item.score}</div>
-        `;
+       const platformClass =
+    getPlatformClass(item.platform);
+
+card.innerHTML = `
+    <div class="item-title">${item.title}</div>
+
+    <div class="platform-badge ${platformClass}">
+        ${item.platform}
+    </div>
+
+    <div class="score">
+        ⭐ ${item.score}
+    </div>
+`;
 
         container.appendChild(card);
 
