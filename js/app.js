@@ -100,16 +100,22 @@ async function loadSeries() {
 
     data.series.forEach(item => {
 
-        const li = document.createElement('li');
+        const card = document.createElement('div');
 
-        li.textContent =
-            `${item.title} • ${item.platform} • Score ${item.score}`;
+        card.className = 'item-card';
 
-        container.appendChild(li);
+        card.innerHTML = `
+            <div class="item-title">${item.title}</div>
+            <div class="item-info">${item.platform}</div>
+            <div class="score">⭐ Score ${item.score}</div>
+        `;
+
+        container.appendChild(card);
 
     });
 
 }
+
 
 async function loadMovies() {
 
