@@ -77,12 +77,35 @@ async function loadLive() {
 
     data.live.forEach(item => {
 
-        const li = document.createElement('li');
+        let icon = "📺";
 
-        li.textContent =
-            `${item.time} • ${item.title} • ${item.channel}`;
+        if (item.type === "SPORT") {
+            icon = "⚽";
+        }
 
-        container.appendChild(li);
+        if (item.type === "MOVIE") {
+            icon = "🎬";
+        }
+
+        const card = document.createElement('div');
+
+        card.className = 'item-card';
+
+        card.innerHTML = `
+            <div class="item-title">
+                ${icon} ${item.title}
+            </div>
+
+            <div class="item-info">
+                ${item.channel}
+            </div>
+
+            <div class="badge">
+                ${item.time}
+            </div>
+        `;
+
+        container.appendChild(card);
 
     });
 
