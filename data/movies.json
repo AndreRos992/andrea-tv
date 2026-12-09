@@ -1,0 +1,24 @@
+{
+  "movies": [
+    {
+      "title": "Oppenheimer",
+      "platform": "Sky Primafila",
+      "score": 94
+    },
+    {
+      "title": "Dune Parte II",
+      "platform": "Prime Video",
+      "score": 92
+    },
+    {
+      "title": "Top Gun Maverick",
+      "platform": "Sky On Demand",
+      "score": 91
+    },
+    {
+      "title": "The Killer",
+      "platform": "Netflix",
+      "score": 88
+    }
+  ]
+}
