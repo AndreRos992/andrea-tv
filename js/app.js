@@ -42,6 +42,30 @@ async function loadWatchlist() {
 
 }
 
+async function loadRecommendations() {
+
+    const response = await fetch('./data/recommendations.json');
+
+    const data = await response.json();
+
+    const container = document.getElementById('recommendations-container');
+
+    container.innerHTML = '';
+
+    data.recommendations.forEach(item => {
+
+        const li = document.createElement('li');
+
+        li.textContent =
+            `${item.title} • ${item.platform} • Score ${item.score}`;
+
+        container.appendChild(li);
+
+    });
+
+}
+
+
 loadWatching();
 loadWatchlist();
-
+loadRecommendations();
