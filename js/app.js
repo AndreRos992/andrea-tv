@@ -141,7 +141,7 @@ async function loadSeries() {
 
     container.innerHTML = '';
 
-    data.series.forEach(item => {
+    data.series.slice(0, 5).forEach(item => {
 
         const card = document.createElement('div');
 
@@ -179,7 +179,7 @@ async function loadMovies() {
 
     container.innerHTML = '';
 
-    data.movies.forEach(item => {
+    data.live.slice(0, 8).forEach(item => {
 
         const card = document.createElement('div');
 
